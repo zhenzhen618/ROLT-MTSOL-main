@@ -1,0 +1,89 @@
+ETTh(pred_len=96,192,336,720)
+--use_calendar
+--time_freq: 'H'
+--lookback_len: 96
+--dim: 192
+--dim_head: 32
+--heads: 6
+--patch_len: 24
+--patch_stride: 12
+--num_landmarks: 18
+--mem_topk: 1
+--s_frac: 0.05(96), 0.03(192), 0.02(336), 0.01(720)
+
+ETTm(pred_len=96,192,336,720)
+--use_calendar
+--time_freq: '15min'
+--lookback_len: 96
+--dim: 192
+--dim_head: 32
+--heads: 6
+--patch_len: 24
+--patch_stride: 12
+--num_landmarks: 18(96,192), 24(336,720)
+--mem_topk: 1
+--s_frac: 0.05(96), 0.03(192), 0.02(336), 0.01(720)
+
+Weather(pred_len=96,192,336,720)
+--use_calendar
+--time_freq: '10min'
+--lookback_len: 96
+--dim: 192
+--dim_head: 32
+--heads: 6
+--patch_len: 24
+--patch_stride: 12
+--num_landmarks: 24
+--mem_topk: 4
+--s_frac: 0.05(96), 0.03(192), 0.02(336), 0.01(720)
+
+Solar(pred_len=12,24,48,96)
+--use_calendar
+--time_freq: '10min'
+--lookback_len: 60
+--dim: 192
+--dim_head: 32
+--heads: 6
+--patch_len: 24
+--patch_stride: 12
+--num_landmarks: 24
+--mem_topk: 1
+--s_frac: 0.05(12), 0.03(24), 0.02(48), 0.01(96)
+
+PEMS(pred_len=12,24,48,96)
+--time_freq: '10min'
+--lookback_len: 144
+--dim: 384
+--dim_head: 64
+--heads: 6
+--patch_len: 48
+--patch_stride: 48
+--num_landmarks: 18
+--mem_topk: 1
+--s_frac: 0.05(12), 0.03(24), 0.02(48), 0.01(96)
+
+CSI300(pred_len=12,24,48,96)
+--use_calendar
+--time_freq: 'D'
+--lookback_len: 112
+--dim: 192
+--dim_head: 32
+--heads: 6
+--patch_len: 12
+--patch_stride: 16
+--num_landmarks: 24
+--mem_topk: 1
+--s_frac: 0.05(12), 0.03(24), 0.02(48), 0.01(96)
+
+NASDAQ100(pred_len=12,24,48,96)
+--use_calendar
+--time_freq: 'D'
+--lookback_len: 112
+--dim: 192
+--dim_head: 32
+--heads: 6
+--patch_len: 12
+--patch_stride: 16
+--num_landmarks: 24
+--mem_topk: 1
+--s_frac: 0.05(12), 0.03(24), 0.02(48), 0.01(96)
